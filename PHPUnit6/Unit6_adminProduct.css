@@ -1,0 +1,102 @@
+/*Set the size and position for the main section (products table)*/
+main{
+    grid-column:  1 / 5;
+    grid-row: header-end / footer-start;
+    
+}
+/*Set the size, position, and color for the aside section (product form)*/
+aside{
+    grid-column: 5 / 6;
+    grid-row: header-end / footer-start;
+    background-color: #C0C2EC;
+}
+/*Give all 3 sections some padding, borders, and margins. */
+main,
+article,
+aside{
+    margin:0.5rem;
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 0.5rem;
+    font-size: 1rem;
+}
+#productDiv{
+    max-height: 30%;
+    overflow:scroll;
+    overflow-x:hidden;
+}
+/*Make the table take up the entire section length and have single borders instea of double*/
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+/*Give the tabel and it's head and row items borders*/
+table,
+th,
+tr{
+    border: 1px solid black;
+    padding: 0.25rem;
+    text-align:center;
+}
+/*Give the table entries extra padding.*/
+td{
+    padding: 0.5rem;
+    text-align:center;
+}
+
+/*Code for the forum section of the page*/
+/*Make the text for the legends dark and larger*/
+.fieldset_legend{
+    color:black;
+    font-weight: bold;
+    font-size: 1.5rem;
+    font-family:Arial, Helvetica, sans-serif
+}
+/*Make the first and last form_block purple, and the middle one white.*/
+.form_block{
+    background-color: white;
+    color:black;
+    margin: 2rem;
+    border: 2px solid black;
+    border-radius:10px;
+    padding: 1rem;
+}
+.form_block:first-child{
+    color: white;
+    background-color:#C0C2EC;
+}
+/*Make the labels and input fields an inline block.*/
+label{
+	display:inline-block;
+}
+/*Give all the labels a red star after.*/
+.req:after{
+    content: " *";
+    color: red;
+}
+#deleteButton{
+    border: 2px solid black;
+    padding: 1em;
+    background-color:#FF4444;
+}
+#addPetButton, 
+#updateButton{
+    border: 2px solid black;
+    padding: 1em;
+    background-color:#C0C2EC;
+}
+#errorBox{
+    width: 80%;
+    margin: auto;
+    margin-top: 10%;
+    min-height: 5%;
+    padding: 0.5em;
+    color:#FF4444;
+    border: 1px solid black;
+    border-radius: 10px;
+    text-align:center;
+    background-color:#C0C2EC;
+}
+.selected{
+    background-color: #C0C2EC;
+}

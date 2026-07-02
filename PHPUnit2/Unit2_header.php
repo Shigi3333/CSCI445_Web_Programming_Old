@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--Declare all the meaningful meta information and link the necessary files-->
+	<title><?php echo($title); ?></title>
+	<meta charset="UTF-8">
+	<meta name="author" content="Derek Suzumoto">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link type="text/css" rel="stylesheet" href="Unit2_common.css">
+    <link type="text/css" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<!--Create the header with some text-->
+<header> 
+	<h1>Welcome to the pet store</h1>
+    <p>Less animal cruelty than PETA</p>
+    <!--Establish a nav bar-->
+    <nav class="desktop">
+    <!--Use PHP to detect the $current_page variable and make the proper button active.-->
+	<?php
+        $pages = array("Home Page" => "/PHPUnit1/unit1_store.php",
+                        "Cats" => "/PHPUnit1/unit1_store.php",
+                        "Dogs" => "/PHPUnit1/unit1_store.php",
+						"Deer" => "/PHPUnit1/unit1_store.php",
+						"Goats" => "/PHPUnit1/unit1_store.php",
+						"Birds" => "/PHPUnit1/unit1_store.php"); 
+
+        foreach ($pages as $page_name => $page_path){
+            if($page_name === $current_page){
+                print '<a href="'.$page_path.'" class="active">'.$page_name.'</a>';
+            }else{
+                print '<a href="'.$page_path.'">'.$page_name.'</a>';
+            }
+        }
+    ?>
+	<!--Add a hamburger menu button for mobile users-->
+	<a href="javascript:void(0);" class="icon" onclick="navMenuToggle()">
+		<i class="fa fa-bars"></i>
+	</a>
+</nav>
+</header>
+<!--Declare a script to toggle the menu between desktop and responsive-->
+<script>
+	function navMenuToggle(){
+        var x = document.getElementsByTagName("nav")[0];
+        if(x.className === "desktop"){
+            x.className += " responsive";
+        }else{
+            x.className = "desktop";
+        }
+    }
+</script>

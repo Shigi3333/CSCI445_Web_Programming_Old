@@ -1,0 +1,153 @@
+/*Declare the size and position of the answer and history boxes.*/
+main,
+aside{
+    grid-row: header-end / footer-start;
+}
+main{
+    grid-column: 3/span 3;
+    margin: auto;
+}
+aside{
+    grid-column: 1/3;
+}
+
+/*Code for the forum section of the page*/
+form{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-flow: column;
+}
+input[type=text]{
+    outline: none;
+    border: none;
+    background-color:#EDE4E0;
+    color: black;
+    margin: .25rem;
+    padding: .125rem;
+}
+textarea{
+    outline: none;
+    border: none;
+    background-color:#EDE4E0;
+    color: black;
+    margin: .25rem;
+    padding: .125rem;
+}
+#RecipeName{
+    width: 100%;
+}
+.stepInput{
+    width: 100%;
+}
+/*Make the text for the legends dark and larger*/
+fieldset{
+    border:none;
+}
+.fieldsetLegend{
+    color:black;
+    font-weight: bold;
+    font-size: 1.5rem;
+    font-family:Arial, Helvetica, sans-serif;
+}
+/*Make the first and last form_block purple, and the middle one white.*/
+.formBlock{
+    background-color: #FFFBE9;
+    color:black;
+    width: 100%;
+    display: flex;
+    text-align:center;
+    justify-content: center;
+    padding: .5rem 0 .5rem 0;
+}
+.formBlock:nth-child(even){
+    background-color: #C8DBBE;
+}
+#RecipeBox{
+    height:fit-content;
+}
+#IngredientsBox{
+    position: relative;
+    flex-grow: 1;
+    overflow-y: auto;
+}
+#StepsBox{
+    position: relative;
+    flex-grow: 1;
+    overflow-y: auto;
+}
+#SubmitButton{
+    width: 100%;
+    outline: none;
+    border: none;
+    background-color: #F4EAD5;
+    font-size: 1.75rem;
+    color: black;
+    padding: 0.25rem;
+}
+#SubmitButton:hover{
+    background-color:#C8DBBE;
+}
+/*Give all the labels a red star after.*/
+.req:after{
+    content: " *";
+    color: red;
+}
+
+/*Code for the preview section of the page.*/
+/*Format the viewer*/
+#RecipeLinkWrapper{
+    display: block;
+    max-width:fit-content;
+    text-decoration: none;
+    color: black;
+}
+#RecipeNameViewer{
+    font-size: 1.75rem;
+    font-weight:bold;
+    padding: 1rem 0 0.5rem 1rem;
+}
+#SourceNameViewer{
+    font-size: 1.25rem;
+    color:#777777;
+    padding: 0 0 2rem 2rem;
+}
+#RecipeLinkWrapper:hover{
+    background-color: #d8e9cf;
+}
+#IngredientsTable{
+    padding-bottom: 2rem;
+}
+#IngredientsTable td{
+    padding:0 1rem 0 1rem;
+}
+.ingredientNameViewer{
+    font-size: 1.125rem;
+    color:black;
+}
+.ingredientQuantityViewer{
+    color:#777777;
+}
+.recipeLabelViewer{
+    color:#777777;
+    font-size: 1.25rem;
+    padding-left: 1rem;
+}
+.recipeStepViewer{
+    padding-left: 3rem;
+}
+#LinkButton{
+    display: block;
+    font-size: 2rem;
+    text-decoration: none;
+    color: black;
+    text-align: center;
+    background-color: #C8DBBE;
+    max-width: fit-content;
+    padding: 1rem 2.5rem 1rem 2.5rem;
+    margin: 1.5rem auto 0.5rem auto;
+}
+#LinkButton:hover{
+    background-color: #d8e9cf;
+}
+

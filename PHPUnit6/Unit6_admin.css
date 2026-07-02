@@ -1,0 +1,45 @@
+/*Set the size and position for the main section (customer info)*/
+main{
+    grid-column:  1 / 4;
+    grid-row: header-end / 12;
+    
+}
+/*Set the size and position for the article section (order info)*/
+article{
+    grid-column: 1 / 4;
+    grid-row: 12 / footer-start;
+}
+/*Set the size, position, and color for the aside section (product info)*/
+aside{
+    grid-column: 4 / 6;
+    grid-row: header-end / 13;
+    background-color: #C0C2EC;
+}
+/*Give all 3 sections some padding, borders, and margins. */
+main,
+article,
+aside{
+    margin:0.5rem;
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 0.5rem;
+    font-size: 1rem;
+}
+/*Make the table take up the entire section length and have single borders instea of double*/
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+/*Give the tabel and it's head and row items borders*/
+table,
+th,
+tr{
+    border: 1px solid black;
+    padding: 0.25rem;
+    text-align:center;
+}
+/*Give the table entries extra padding.*/
+td{
+    padding: 0.5rem;
+    text-align:right;
+}

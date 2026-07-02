@@ -1,0 +1,168 @@
+/*Declare the size and position of the answer and history boxes.*/
+main,
+aside{
+    grid-row: header-end / footer-start;
+}
+main{
+    grid-column: 2 / span 4;
+    overflow-y: auto;
+    margin: auto;
+    max-height:85vh;
+}
+aside{
+    grid-column: 1 / 2;
+    background-color: #FFFBE9;
+    display: flex;
+    flex-flow: column;
+}
+/*Code for the recipe list section of the page*/
+/*Label the recipes list*/
+#SavedRecipesLabel{
+    font-size: 1.5 rem;
+    text-align:center;
+    padding: 0.25rem 0 0.25rem 0;
+    background-color: #F4EAD5;
+}
+/*Style the Search Bar*/
+#SearchBar{
+    color: black;
+    display: flex;
+    padding: 2px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: .125rem;
+}
+#SearchBar input{
+    border: none;
+    background: transparent;
+    margin: 0;
+    padding: 0.25rem;
+    font-size: 1rem;
+    color: #777777;
+    width: 100%;
+}
+#SearchBar input:focus{
+    outline: none;
+}
+#SearchBar button{
+    border: none;
+    outline: none;
+    background-color: transparent;
+    background-color: none;
+    padding: .25rem;
+}
+#SearchBar button:hover{
+    background-color:#C8DBBE;
+}
+/*Format the box that holds all the recipes*/
+#RecipesBox{
+    position: relative;
+    flex-grow: 1;
+    overflow-y: auto;
+}
+.recipe{
+    padding: 0.25rem;
+}
+.recipe:hover{
+    background-color: #C8DBBE;
+}
+.recipeName{
+    font-size: 1.25rem;
+}
+.sourceName{
+    font-size: 0.9rem;
+    text-align: right;
+    color: #777777;
+}
+/*Style the suggestions Box*/
+#SuggestionsBox{
+    grid-column: 2;
+    grid-row: header-end;
+    height: fit-content;
+    max-width: 60%;
+    overflow-y:auto;
+    background-color: #F4EAD5;
+    visibility: hidden;
+}
+#SearchNotFoundMessage{
+    color:#777777;
+    font-size:1.5rem;
+    text-align:center;
+    padding:1rem;
+}
+/*Format the button to add recipes below the recipe list*/
+#RecipeCountButton{
+    text-decoration: none;
+    text-align:center;
+    color: white;
+    background-color: #413b33;
+    width: 100%;
+    padding:1.5rem 0 1.5rem 0;
+    justify-content: center;
+    position: relative;
+}
+#RecipeCountButton:hover{
+    background-color: #EDE4E0;
+    color: black;
+}
+#RecipeCount{
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/*Format the viewer*/
+#RecipeLinkWrapper{
+    display: block;
+    max-width:fit-content;
+    text-decoration: none;
+    color: black;
+}
+#RecipeNameViewer{
+    font-size: 1.75rem;
+    font-weight:bold;
+    padding: 1rem 0 0.5rem 1rem;
+}
+#SourceNameViewer{
+    font-size: 1.25rem;
+    color:#777777;
+    padding: 0 0 2rem 2rem;
+}
+#RecipeLinkWrapper:hover{
+    background-color: #d8e9cf;
+}
+#IngredientsTable{
+    padding-bottom: 2rem;
+}
+#IngredientsTable td{
+    padding:0 1rem 0 1rem;
+}
+.ingredientNameViewer{
+    font-size: 1.125rem;
+    color:black;
+}
+.ingredientQuantityViewer{
+    color:#777777;
+}
+.recipeLabelViewer{
+    color:#777777;
+    font-size: 1.25rem;
+    padding-left: 1rem;
+}
+.recipeStepViewer{
+    padding-left: 3rem;
+}
+#LinkButton{
+    display: block;
+    font-size: 2rem;
+    text-decoration: none;
+    color: black;
+    text-align: center;
+    background-color: #C8DBBE;
+    max-width: fit-content;
+    padding: 1rem 2.5rem 1rem 2.5rem;
+    margin: 1.5rem auto 0.5rem auto;
+}
+#LinkButton:hover{
+    background-color: #d8e9cf;
+}
+

@@ -1,0 +1,33 @@
+/*Declare the size and position of the answer and history boxes.*/
+main,
+aside{
+    grid-row: header-end / footer-start;
+}
+main{
+    grid-column: 1 / span 3;
+    margin:auto;
+    margin-top:2rem;
+}
+aside{
+    grid-column: span 2;
+    margin: auto;
+}
+
+/*Code for the preview section of the page.*/
+#previewWindow{
+    max-height:65vh;
+    max-width: 75vw;
+}
+#infoBox{
+    max-width:fit-content;
+    max-height: fit-content;
+    margin: auto;
+    margin-top:2rem;
+    border: 2px solid black;
+    border-radius: 5px;
+    text-align:center;
+    max-height: auto;
+}
+#productDescription{
+    margin: 1em;
+}
